@@ -11,7 +11,7 @@ export DJANGO_SETTINGS_MODULE=tests.benchmark_settings
 
 I run the command on my MBP and found `ngram` have influence on the `index` operation
 
-And `PROCS`, `MEMORY` have no effect.
+And `PROCS`, `MEMORY` have no effect. (maybe that is because the data is still not `huge`?)
 
 ### Data
 
